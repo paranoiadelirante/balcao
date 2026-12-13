@@ -14,7 +14,10 @@ const tela = ['index.html', 'app.js', 'logic.js']
 const JARGAO = [
   'api', 'webhook', 'llm', 'dashboard', 'chatbot', 'saas', 'onboarding',
   'backend', 'frontend', 'deploy', 'workflow', 'prompt', 'token', 'crm',
-  'lead', 'funil de vendas', 'kpi', 'roi', 'machine learning', 'big data'
+  'lead', 'funil de vendas', 'kpi', 'roi', 'machine learning', 'big data',
+  // English jargon a small-business owner should not need either:
+  'synergy', 'leverage', 'upsell', 'cross-sell', 'touchpoint', 'funnel',
+  'conversion rate', 'churn', 'stakeholder', 'deliverable', 'bandwidth'
 ];
 
 test('tela principal não tem jargão sem explicação', () => {

@@ -6,6 +6,13 @@ O nome é o lugar onde o dono atende todo dia: simples de falar, fácil de lembr
 **Demonstração:** a oficina, os preços e os dados desta página são de exemplo.
 Nenhum cliente real, nenhuma métrica inventada.
 
+**Dois idiomas:** a página abre em português e tem botão **Português / English**
+no topo. Em inglês, tudo muda junto: apresentação, os 3 módulos, preços de
+referência internacionais, perguntas frequentes, recados e os dados de exemplo
+(oficina, clientes, planilha e respostas aprovadas traduzidos). O link direto
+para a versão em inglês é o endereço da página com `?lang=en` no final — é esse
+link que vai para o portfólio em inglês (Fiverr, Freelancer.com, Contra).
+
 ## O que cada parte faz
 
 1. **Agenda sem bagunça** — o cliente escolhe serviço (com duração e preço à vista),
@@ -43,6 +50,44 @@ Diferencial, visível na página: **não inventa resposta, demonstração antes,
 
 Custos de terceiros, se um dia forem necessários (por exemplo, o canal oficial de
 mensagens), ficam na conta do dono e são combinados antes, por escrito.
+
+## Balcão in English
+
+Booking, a sales page, and support for small businesses — a repair shop, clinic,
+or store. The page opens in Portuguese; tap **English** at the top (or open the
+page address with `?lang=en`) and everything switches together: the pitch, the
+three parts, prices, common questions, messages, and the example data (shop,
+customers, sheet, and approved answers, all translated).
+
+1. **Booking without the mess** — customers pick a service (with time and price
+   up front), a day, and an open time, and confirm right away. The owner sees
+   the whole day, honest numbers, customer search and history, blocked times,
+   and moving or cancelling with one tap.
+2. **Your month on one page** — reads the sheet the owner already has (columns:
+   date, item, quantity, amount, stock), compares with last month in plain
+   words, charts sales by day or week, and warns what is running low with a
+   suggested order. The file is read on the owner's device; nothing is sent out.
+3. **Support that knows when to call you** — answers only from the owner's
+   approved list. A question outside the list never gets a made-up answer: it
+   joins the owner line with a summary of the chat.
+
+The promise, visible on the page: **never makes up an answer, demo first,
+fixed price.**
+
+### Fixed prices (starting prices, first clients)
+
+| Package | Price | Ready in |
+| --- | --- | --- |
+| Your month on one page | from US$75 | 4 business days |
+| Booking without the mess | from US$90 | 5 business days |
+| Support that calls you | from US$110 | 7 business days |
+
+The fixed price is confirmed in writing before any work starts. Third-party
+costs, if they are ever needed (for example, an official messaging channel),
+stay in the owner account and are agreed in advance, in writing.
+
+Run it the same way: `npm start`, then open the page and tap **English**
+(or add `?lang=en`). No dependencies to install, nothing to pay.
 
 ## Como rodar
 
@@ -82,13 +127,16 @@ validação do que a pessoa digita; nenhum dado pessoal real nesta demonstraçã
 
 ## Testes
 
-`npm test` — 29 testes cobrindo: agenda (ocupado/cancelado/bloqueado, linha do dia,
+`npm test` — 37 testes cobrindo: agenda (ocupado/cancelado/bloqueado, linha do dia,
 indicadores, busca, filtro, histórico, remarcar), painel (leitura de planilha com
 vírgula, ponto e vírgula, valor em reais e linhas bagunçadas com avisos; filtro por
 período; comparação explicada; série do gráfico somando o período; tabela ordenável;
 sugestão de compra), atendimento (categorias, fila do dono, estatísticas, perguntas
 rápidas e a regra de **não inventar resposta**), guarda contra jargão na tela
-principal e acessibilidade básica.
+principal (português e inglês) e acessibilidade básica. A versão em inglês tem
+testes próprios: serviços, dinheiro e datas no formato de lá, agenda e lembrete
+traduzidos, planilha com títulos em inglês e valores em dólar, comparação e
+resumo em inglês, perguntas rápidas em inglês e a mesma regra de não inventar.
 
 ## Limitações honestas desta demonstração
 
@@ -105,6 +153,10 @@ principal e acessibilidade básica.
   mínimo), não uma previsão. Quem decide a encomenda é o dono.
 - Horários são fixos de demonstração (segunda a sábado, grade de 1 hora).
   Na implantação, a grade vira a do negócio do cliente.
+- Cada idioma guarda a sua própria demonstração no aparelho: o que você testar
+  em português não aparece na versão em inglês, e vice-versa. É de propósito —
+  assim cada versão mostra a oficina de exemplo traduzida por inteiro. A escolha
+  de idioma fica guardada no aparelho; o link com `?lang=en` abre direto em inglês.
 
 ## Estrutura
 
@@ -113,7 +165,7 @@ public/          página, visual e regras (logic.js roda no navegador e nos test
 server.js        servidor local simples, sem dependências
 api/health.js    verificação de que está no ar (publicação futura)
 test/            testes automatizados
-screenshots/     fotos do produto rodando, para portfólio
+screenshots/     fotos do produto rodando, para portfólio (inclui balcao-english.png)
 ```
 
 Feito por Jessey, no Brasil.

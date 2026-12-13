@@ -36,6 +36,12 @@ a { color: var(--verde); }
 .topo nav { display: flex; gap: 18px; flex-wrap: wrap; }
 .topo nav a { color: var(--tinta); text-decoration: none; font-weight: 600; }
 .topo nav a:hover { text-decoration: underline; }
+.idiomas { display: flex; border: 1px solid var(--linha); border-radius: 999px; overflow: hidden; background: var(--cartao); }
+.idiomas button {
+  font: inherit; font-size: 0.92rem; font-weight: 600; background: none; border: 0;
+  padding: 6px 14px; cursor: pointer; color: var(--tinta-suave);
+}
+.idiomas button[aria-pressed="true"] { background: var(--verde); color: #fff; }
 
 .abertura { padding: 48px 0 8px; }
 .selo {
