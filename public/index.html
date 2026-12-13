@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balcão — agenda, painel e atendimento para pequenos negócios</title>
+<meta name="description" content="Agenda sem bagunça, seu mês em uma página e atendimento que não inventa resposta. Demonstração funcionando, preço fechado.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topo">
+  <div class="miolo topo-linha">
+    <p class="marca">Balcão</p>
+    <nav aria-label="Partes da página">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#painel">Painel</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#precos">Preços</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+  </div>
+</header>
+
+<main class="miolo">
+  <section class="abertura">
+    <p class="selo">Demonstração — dados de exemplo, nenhum cliente real</p>
+    <h1>Seu negócio organizado, sem você virar refém do celular.</h1>
+    <p class="chamada">Três ajudantes simples para oficina, clínica ou loja: o cliente marca horário sozinho,
+    você enxerga o mês em uma página e o atendimento responde só o que você aprovou — quando não sabe, chama você.</p>
+    <ul class="diferenciais">
+      <li><strong>Não inventa resposta.</strong> Fora do que você aprovou, chama uma pessoa.</li>
+      <li><strong>Demonstração antes.</strong> Você vê funcionando com os seus dados antes de fechar.</li>
+      <li><strong>Preço fechado.</strong> Escopo, prazo e valor por escrito, sem surpresa.</li>
+    </ul>
+    <p class="acoes">
+      <a class="botao" href="#agenda">Testar a demonstração</a>
+      <a class="botao botao-claro" href="#precos">Ver preços fechados</a>
+    </p>
+    <p class="nota">Nesta página, a oficina é de exemplo. Teste à vontade: nada aqui é de verdade, e nada sai do seu aparelho.</p>
+  </section>
+
+  <section id="problema" class="modulo" aria-labelledby="titulo-problema">
+    <div class="modulo-cabeca">
+      <h2 id="titulo-problema">O problema de todo dia</h2>
+      <p>Quem tem oficina, clínica ou loja conhece a cena:</p>
+    </div>
+    <div class="tres-colunas">
+      <article class="cartao dor">
+        <h3>O celular não para</h3>
+        <p>Cliente pergunta preço e horário o dia inteiro. Você para o serviço para responder — ou demora e perde o cliente.</p>
+      </article>
+      <article class="cartao dor">
+        <h3>A agenda vira bagunça</h3>
+        <p>Horário marcado no caderno, no papelzinho e na conversa. Um esquece, outro marca por cima, e quem falta nem avisa.</p>
+      </article>
+      <article class="cartao dor">
+        <h3>O mês fecha no escuro</h3>
+        <p>A planilha existe, mas ninguém lê. Você só descobre que o estoque acabou — ou que o mês foi fraco — quando já passou.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="como-funciona" class="modulo" aria-labelledby="titulo-como">
+    <div class="modulo-cabeca">
+      <h2 id="titulo-como">Como funciona, em 3 passos</h2>
+    </div>
+    <ol class="passos">
+      <li class="cartao">
+        <p class="passo-numero" aria-hidden="true">1</p>
+        <h3>Você aprova o conteúdo</h3>
+        <p>Serviços, preços, horários e respostas: tudo sai do que você já usa hoje. Nada é inventado por nós.</p>
+      </li>
+      <li class="cartao">
+        <p class="passo-numero" aria-hidden="true">2</p>
+        <h3>Você vê funcionando</h3>
+        <p>Montamos a demonstração com os seus dados e você testa no seu celular, sem compromisso.</p>
+      </li>
+      <li class="cartao">
+        <p class="passo-numero" aria-hidden="true">3</p>
+        <h3>Só então você decide</h3>
+        <p>Preço fechado por escrito, prazo combinado e o que fica de fora também escrito. Sem mensalidade escondida.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="agenda" class="modulo" aria-labelledby="titulo-agenda">
+    <div class="modulo-cabeca">
+      <h2 id="titulo-agenda">1. Agenda sem bagunça</h2>
+      <p>O cliente escolhe serviço, dia e horário livre. Você vê o dia organizado, bloqueia o horário do almoço,
+      remarca com um toque e o lembrete fica registrado para o cliente não faltar.</p>
+    </div>
+    <div class="duas-colunas">
+      <form id="form-agenda" class="cartao">
+        <h3>Marcar um horário</h3>
+        <label>Serviço
+          <select id="agenda-servico" required></select>
+        </label>
+        <label>Dia
+          <select id="agenda-dia" required></select>
+        </label>
+        <fieldset>
+          <legend>Horários livres</legend>
+          <div id="agenda-horarios" class="horarios" role="group" aria-label="Horários livres"></div>
+        </fieldset>
+        <label>Nome de quem vai ser atendido
+          <input id="agenda-nome" type="text" autocomplete="name" placeholder="Ex.: Maria Silva" required>
+        </label>
+        <label>Telefone para o lembrete (opcional)
+          <input id="agenda-telefone" type="tel" autocomplete="tel" placeholder="Ex.: (11) 99999-0000">
+        </label>
+        <button class="botao" type="submit">Confirmar horário</button>
+        <p id="agenda-recado" class="recado" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="cartao">
+        <h3>Agenda do dono</h3>
+        <div class="filtros">
+          <label>Ver o dia
+            <select id="dono-dia"></select>
+          </label>
+          <label>Serviço
+            <select id="dono-servico">
+              <option value="">Todos os serviços</option>
+            </select>
+          </label>
+          <label>Buscar cliente
+            <input id="dono-busca" type="search" placeholder="Nome ou telefone" autocomplete="off">
+          </label>
+        </div>
+        <div id="dono-indicadores" class="indicadores" aria-live="polite"></div>
+        <p class="nota">Toque em <strong>Remarcar</strong> e escolha o novo horário, ou arraste o atendimento
+        para um horário livre. Horário livre pode ser bloqueado (almoço, compromisso, folga).</p>
+        <div id="remarcar-caixa" class="remarcar-caixa" hidden></div>
+        <ul id="dono-lista" class="lista"></ul>
+        <div id="cliente-historico"></div>
+        <h4>Lembretes registrados</h4>
+        <ul id="lembretes-lista" class="lista lista-miuda"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="painel" class="modulo" aria-labelledby="titulo-painel">
+    <div class="modulo-cabeca">
+      <h2 id="titulo-painel">2. Seu mês em uma página</h2>
+      <p>Ele lê a planilha que você já tem e mostra, em linguagem simples, quanto vendeu, o que mais saiu,
+      como está em relação ao mês anterior e o que está acabando — com sugestão de quanto encomendar.</p>
+    </div>
+    <div class="cartao">
+      <div class="painel-acoes">
+        <button class="botao botao-claro" id="painel-exemplo" type="button">Usar planilha de exemplo</button>
+        <label class="botao botao-claro arquivo">Enviar minha planilha
+          <input id="painel-arquivo" type="file" accept=".csv,text/csv" hidden>
+        </label>
+        <button class="botao botao-claro" id="painel-baixar" type="button">Baixar resumo</button>
+      </div>
+      <p class="nota">A planilha precisa das colunas <strong>data, item, quantidade, valor, estoque</strong>.
+      O arquivo é lido aqui no seu aparelho; nada é enviado para fora.</p>
+      <p id="painel-recado" class="recado" role="status" aria-live="polite"></p>
+      <ul id="painel-avisos" class="avisos"></ul>
+
+      <div class="filtros">
+        <label>Período
+          <select id="painel-periodo">
+            <option value="mes">Mês mais recente</option>
+            <option value="mes-anterior">Mês anterior</option>
+            <option value="30-dias">Últimos 30 dias da planilha</option>
+            <option value="tudo">Tudo o que está na planilha</option>
+          </select>
+        </label>
+        <label>Gráfico
+          <select id="painel-agrupamento">
+            <option value="dia">Vendas por dia</option>
+            <option value="semana">Vendas por semana</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="painel-numeros" class="numeros"></div>
+      <p id="painel-comparacao" class="comparacao"></p>
+
+      <h3>Vendas no período</h3>
+      <div id="painel-grafico" class="grafico"></div>
+
+      <div class="duas-colunas">
+        <div>
+          <h3>Itens que mais venderam</h3>
+          <div id="painel-mais-vendidos"></div>
+        </div>
+        <div>
+          <h3>Estoque acabando</h3>
+          <ul id="painel-acabando" class="lista"></ul>
+        </div>
+      </div>
+
+      <h3>Todos os itens do período</h3>
+      <p class="nota">Toque no título de uma coluna para ordenar a tabela.</p>
+      <div class="tabela-caixa">
+        <table id="painel-tabela" class="tabela"></table>
+      </div>
+    </div>
+  </section>
+
+  <section id="atendimento" class="modulo" aria-labelledby="titulo-atendimento">
+    <div class="modulo-cabeca">
+      <h2 id="titulo-atendimento">3. Atendimento que sabe a hora de chamar você</h2>
+      <p>Ele responde só a partir do que você aprovou. Perguntou algo fora da lista? Ele não inventa:
+      entra na sua fila com o resumo da conversa, para você responder quando puder.</p>
+    </div>
+    <div id="atendimento-numeros" class="indicadores" aria-live="polite"></div>
+    <div class="duas-colunas">
+      <div class="cartao conversa">
+        <h3>Conversa de exemplo</h3>
+        <div id="conversa" class="conversa-caixa" aria-live="polite"></div>
+        <p class="nota">Perguntas rápidas para testar:</p>
+        <div id="perguntas-rapidas" class="perguntas-rapidas"></div>
+        <form id="form-conversa" class="conversa-form">
+          <label class="so-leitor" for="conversa-texto">Sua pergunta</label>
+          <input id="conversa-texto" type="text" placeholder="Pergunte: quanto custa a revisão?" autocomplete="off">
+          <button class="botao" type="submit">Enviar</button>
+        </form>
+        <h4>Esperando você (fila do dono)</h4>
+        <ul id="fila-lista" class="lista"></ul>
+      </div>
+
+      <div class="cartao">
+        <h3>O que o dono aprovou</h3>
+        <p class="nota">Edite as respostas e salve. O atendimento só pode usar o que estiver aqui.</p>
+        <label>Mostrar categoria
+          <select id="base-categoria"><option value="">Todas as categorias</option></select>
+        </label>
+        <div id="base-lista"></div>
+        <button class="botao botao-claro" id="base-salvar" type="button">Salvar respostas aprovadas</button>
+        <p id="base-recado" class="recado" role="status" aria-live="polite"></p>
+
+        <h4>Adicionar uma resposta aprovada</h4>
+        <form id="form-base-nova">
+          <label>Assunto
+            <input id="base-nova-assunto" type="text" placeholder="Ex.: Entrega" required>
+          </label>
+          <label>Categoria
+            <input id="base-nova-categoria" type="text" placeholder="Ex.: A oficina" required>
+          </label>
+          <label>Palavras que chamam esta resposta (separadas por vírgula)
+            <input id="base-nova-palavras" type="text" placeholder="Ex.: entrega, entregar, leva" required>
+          </label>
+          <label>Resposta aprovada
+            <textarea id="base-nova-resposta" rows="2" placeholder="Escreva exatamente o que pode ser dito." required></textarea>
+          </label>
+          <button class="botao botao-claro" type="submit">Adicionar à lista aprovada</button>
+        </form>
+
+        <h4>Registro para o dono revisar</h4>
+        <label>Buscar no registro
+          <input id="registro-busca" type="search" placeholder="Ex.: preço, funilaria" autocomplete="off">
+        </label>
+        <ul id="registro-lista" class="lista lista-miuda"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="precos" class="modulo" aria-labelledby="titulo-precos">
+    <div class="modulo-cabeca">
+      <h2 id="titulo-precos">Preço fechado, por escrito</h2>
+      <p>Você vê a demonstração funcionando antes de fechar. Sem mensalidade escondida: o que ficar de fora, fica escrito.</p>
+    </div>
+    <div class="precos">
+      <article class="cartao preco">
+        <h3>Agenda sem bagunça</h3>
+        <p class="valor">R$ 590</p>
+        <p>Marcação de horário, agenda do dono, confirmação e lembrete. Pronto em 5 dias úteis.</p>
+      </article>
+      <article class="cartao preco">
+        <h3>Seu mês em uma página</h3>
+        <p class="valor">R$ 490</p>
+        <p>Painel de vendas e estoque a partir da sua planilha, com resumo para baixar. Pronto em 4 dias úteis.</p>
+      </article>
+      <article class="cartao preco">
+        <h3>Atendimento que chama você</h3>
+        <p class="valor">R$ 790</p>
+        <p>Responde só o aprovado, chama o dono com resumo e guarda o registro. Pronto em 7 dias úteis.</p>
+      </article>
+    </div>
+    <p class="nota">Preços de entrada para os primeiros clientes. Custos de terceiros, se um dia forem necessários
+    (por exemplo, o canal oficial de mensagens), ficam na conta do dono e são combinados antes, por escrito.</p>
+    <p class="acoes"><a class="botao" href="#agenda">Voltar e testar a demonstração</a></p>
+  </section>
+
+  <section id="perguntas" class="modulo" aria-labelledby="titulo-perguntas">
+    <div class="modulo-cabeca">
+      <h2 id="titulo-perguntas">Perguntas frequentes</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Preciso trocar meu jeito de trabalhar?</summary>
+        <p>Não. A agenda usa os seus serviços e horários, o painel lê a planilha que você já tem e o
+        atendimento responde com as suas palavras aprovadas. A ideia é organizar o que já existe.</p>
+      </details>
+      <details>
+        <summary>E se o atendimento responder errado?</summary>
+        <p>Ele só responde o que está na lista que você aprovou. Fora da lista, ele não inventa:
+        chama você com o resumo da conversa. E tudo fica registrado para você revisar.</p>
+      </details>
+      <details>
+        <summary>Preciso pagar mensalidade?</summary>
+        <p>O preço é fechado, por escrito, sem mensalidade escondida. Se um dia algum custo de terceiro
+        for necessário, ele fica na sua conta e é combinado antes — nunca aparece de surpresa.</p>
+      </details>
+      <details>
+        <summary>Funciona no meu celular?</summary>
+        <p>Funciona. A página foi feita pensando primeiro no celular, que é onde o dono e o cliente estão.</p>
+      </details>
+      <details>
+        <summary>Posso começar por um módulo só?</summary>
+        <p>Pode. Cada parte tem preço fechado próprio: agenda R$ 590, painel R$ 490 e atendimento R$ 790.
+        Você começa pelo que mais dói hoje e amplia depois, se fizer sentido.</p>
+      </details>
+      <details>
+        <summary>Os dados desta página são de verdade?</summary>
+        <p>Não. É uma demonstração: oficina, clientes, preços e vendas são de exemplo, e tudo fica guardado
+        só no seu aparelho. Na implantação, entram os seus dados de verdade.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="miolo">
+    <p>Balcão — feito por Jessey, no Brasil. Página de demonstração: oficina, preços e dados são de exemplo.</p>
+  </div>
+</footer>
+
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

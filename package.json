@@ -1,0 +1,1 @@
+{"description":"Balcão — agenda, painel e atendimento para pequenos negócios (demonstração)","engines":{"node":">=18"},"name":"balcao","private":true,"scripts":{"start":"node server.js","test":"node --test"},"version":"1.0.0"}
