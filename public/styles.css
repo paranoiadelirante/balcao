@@ -231,3 +231,68 @@ input[type="search"] {
   .mensagem { animation: none; }
   .botao, .horario, .pergunta-rapida, .slot, .barra-grafico { transition: none; }
 }
+
+/* ---- Vitrine agressiva (2026-12-14): hierarquia forte, cor confiante ---- */
+:root {
+  --papel: #f6ecdd;
+  --cartao: #fffdf7;
+  --tinta: #1c1a14;
+  --tinta-suave: #4c463c;
+  --linha: #1c1a14;
+  --verde: #0d7a3e;
+  --verde-escuro: #0d3b26;
+  --amarelo: #f2c14e;
+  --vermelho: #a33b2e;
+}
+.topo { background: var(--verde-escuro); border-bottom: 3px solid var(--tinta); }
+.marca { color: #f6ecdd; font-size: 1.9rem; font-weight: 900; letter-spacing: -0.01em; }
+.topo nav a { color: #eaf5e4; font-weight: 700; }
+.topo nav a:hover { color: var(--amarelo); text-decoration: none; }
+.idiomas { border: 2px solid var(--tinta); background: var(--cartao); }
+.idiomas button[aria-pressed="true"] { background: var(--amarelo); color: var(--tinta); }
+
+.abertura { padding: 56px 0 16px; }
+.selo {
+  background: var(--tinta); color: var(--amarelo); border: 2px solid var(--tinta);
+  border-radius: 0; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.82rem;
+  padding: 7px 14px;
+}
+h1 { font-size: clamp(2.6rem, 6.5vw, 4.4rem); line-height: 1.02; font-weight: 900; letter-spacing: -0.015em; max-width: 15em; }
+.chamada { font-size: 1.3rem; line-height: 1.45; color: var(--tinta); max-width: 40em; }
+.diferenciais li {
+  border: 2.5px solid var(--tinta); border-left: 10px solid var(--verde);
+  box-shadow: 7px 7px 0 var(--tinta); font-size: 1.05rem; padding: 16px 18px;
+}
+.botao {
+  background: var(--verde); border: 3px solid var(--tinta); border-radius: 999px;
+  box-shadow: 5px 5px 0 var(--tinta); font-weight: 800; padding: 14px 28px; font-size: 1.05rem;
+}
+.botao:hover { background: var(--verde-escuro); }
+.botao-claro { background: var(--cartao); color: var(--tinta); }
+.botao-claro:hover { background: var(--amarelo); }
+.botao-mini { padding: 4px 12px; font-size: 0.9rem; box-shadow: 3px 3px 0 var(--tinta); border-width: 2px; }
+
+.modulo { border-top: 3px solid var(--tinta); }
+h2 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); font-weight: 900; letter-spacing: -0.01em; }
+.modulo-cabeca p { font-size: 1.12rem; color: var(--tinta-suave); }
+.cartao { border: 2.5px solid var(--tinta); border-radius: 4px; box-shadow: 9px 9px 0 rgba(28, 26, 20, 0.9); }
+.dor { border-top: 12px solid var(--vermelho); }
+.dor h3 { font-size: 1.45rem; font-weight: 900; }
+.dor p { font-size: 1.05rem; color: var(--tinta); }
+.passo-numero { font-size: 3rem; font-weight: 900; color: var(--vermelho); }
+.passos h3 { font-size: 1.35rem; font-weight: 900; }
+
+.preco { text-align: left; }
+.preco h3 { font-size: 1.3rem; font-weight: 900; }
+.preco .valor { font-size: 3rem; font-weight: 900; color: var(--verde-escuro); }
+.precos .preco:nth-child(2) { background: var(--amarelo); }
+.faq details { border: 2.5px solid var(--tinta); border-radius: 4px; box-shadow: 6px 6px 0 rgba(28,26,20,.9); }
+.faq summary { font-size: 1.08rem; }
+.rodape { background: var(--tinta); color: #f6ecdd; border-top: 3px solid var(--tinta); }
+.numero, .indicador { border: 2px solid var(--tinta); border-radius: 4px; box-shadow: 5px 5px 0 rgba(28,26,20,.85); }
+.lista li { border: 1.5px solid var(--tinta); border-radius: 4px; }
+input[type="text"], input[type="tel"], input[type="search"], select, textarea {
+  border: 2px solid var(--tinta); border-radius: 4px;
+}
+.horario, .pergunta-rapida { border: 2px solid var(--tinta); font-weight: 600; }
+.conversa-caixa, .tabela-caixa { border: 2px solid var(--tinta); border-radius: 4px; }

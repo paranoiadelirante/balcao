@@ -210,9 +210,9 @@
     'Preços': 'Prices',
     'Perguntas': 'Questions',
     'Demonstração — dados de exemplo, nenhum cliente real': 'Demo — example data, no real customers',
-    'Seu negócio organizado, sem você virar refém do celular.': 'Your business organized, without living on your phone.',
-    'Três ajudantes simples para oficina, clínica ou loja: o cliente marca horário sozinho, você enxerga o mês em uma página e o atendimento responde só o que você aprovou — quando não sabe, chama você.':
-      'Three simple helpers for a repair shop, clinic, or store: customers book their own time, you see the month on one page, and support answers only what you approved — when it does not know, it calls you.',
+    'Você não perdeu o cliente pro concorrente. Perdeu pra demora.': 'You did not lose the customer to a competitor. You lost them to a slow reply.',
+    '21h47, o cliente pergunta o preço no WhatsApp. Você está jantando, trabalhando ou dormindo — e amanhã ele marca no outro. O Balcão responde na hora, só com o que você aprovou, marca o horário sozinho e mostra o seu mês em uma página. Oficina, clínica ou loja: quem responde primeiro, fica com o cliente.':
+      '9:47 pm, a customer asks your price on WhatsApp. You are at dinner, at work, or asleep — and tomorrow they book with someone else. Balcão answers right away, only with what you approved, books the time on its own, and shows your month on one page. Repair shop, clinic, or store: whoever answers first keeps the customer.',
     'Não inventa resposta.': 'Never makes up an answer.',
     'Fora do que você aprovou, chama uma pessoa.': 'Outside what you approved, it calls a person.',
     'Demonstração antes.': 'Demo first.',
@@ -223,17 +223,18 @@
     'Ver preços fechados': 'See fixed prices',
     'Nesta página, a oficina é de exemplo. Teste à vontade: nada aqui é de verdade, e nada sai do seu aparelho.':
       'The shop on this page is an example. Try everything: none of it is real, and nothing leaves your device.',
-    'O problema de todo dia': 'The everyday problem',
-    'Quem tem oficina, clínica ou loja conhece a cena:': 'Anyone who runs a shop, clinic, or store knows the scene:',
-    'O celular não para': 'The phone never stops',
-    'Cliente pergunta preço e horário o dia inteiro. Você para o serviço para responder — ou demora e perde o cliente.':
-      'Customers ask about prices and times all day. You stop work to answer — or answer late and lose the customer.',
-    'A agenda vira bagunça': 'The schedule turns into a mess',
-    'Horário marcado no caderno, no papelzinho e na conversa. Um esquece, outro marca por cima, e quem falta nem avisa.':
-      'Bookings live in a notebook, on scraps of paper, and in chat threads. Someone forgets, someone double-books, and no-shows never warn you.',
+    'Onde o dinheiro vaza todo dia': 'Where the money leaks every day',
+    'Não é falta de cliente. É cliente esperando resposta, horário e clareza — e desistindo no caminho:':
+      'It is not a lack of customers. It is customers waiting for an answer, a time, and clarity — and giving up on the way:',
+    '“Quanto custa?” sem resposta': '"How much?" with no answer',
+    'Preço e horário perguntados o dia inteiro, inclusive à noite. Você para o serviço para responder — ou demora, e o cliente fecha com quem respondeu antes.':
+      'Prices and times asked all day, nights included. You stop work to answer — or answer late, and the customer books with whoever replied first.',
+    'Horário no caderno, falta na certa': 'Bookings in a notebook, no-shows for sure',
+    'Marcação no papelzinho e na conversa: um esquece, outro marca por cima, quem falta nem avisa — e a cadeira vazia não volta.':
+      'Bookings on scraps of paper and in chat threads: someone forgets, someone double-books, no-shows never warn you — and an empty chair never comes back.',
     'O mês fecha no escuro': 'The month ends in the dark',
-    'A planilha existe, mas ninguém lê. Você só descobre que o estoque acabou — ou que o mês foi fraco — quando já passou.':
-      'The sheet exists, but nobody reads it. You only find out stock ran out — or the month was weak — after it is over.',
+    'A planilha existe, mas ninguém lê. Você descobre que o estoque acabou — ou que o mês foi fraco — quando já não dá para corrigir.':
+      'The sheet exists, but nobody reads it. You find out stock ran out — or the month was weak — when it is too late to fix.',
     'Como funciona, em 3 passos': 'How it works, in 3 steps',
     'Você aprova o conteúdo': 'You approve the content',
     'Serviços, preços, horários e respostas: tudo sai do que você já usa hoje. Nada é inventado por nós.':

@@ -120,7 +120,7 @@ test('english: page has the language switch and English prices', () => {
   assert.match(html, /lang="pt-BR"/); // português continua sendo o padrão
   assert.match(html, /id="idioma-pt"/);
   assert.match(html, /id="idioma-en"/);
-  assert.match(app, /Your business organized, without living on your phone\./);
+  assert.match(app, /You did not lose the customer to a competitor\. You lost them to a slow reply\./);
   assert.match(app, /Never makes up an answer\./);
   assert.match(app, /from US\$90/);
   assert.match(app, /from US\$75/);
